@@ -1,15 +1,13 @@
-# Getting started with NodeJS
-
 1. [Introduction](#introduction)
 2. [Installation](#installation)
-3. [Node Package Manager]($node-package-manager)
+3. [Node Package Manager](#node-package-manager)
 4. [Callbacks](#callbacks)
 5. [Frameworks](#frameworks)
 6. [From-File-to-File](#from-file-to-file)
 7. [Practice](#practice)
 8. [Credits](#credits)
 
-## Introduction
+# Introduction
 
 NodeJS is a fairly new language with its initial release in 2009. Despite being recent, the community blew up as it is one of the most popular server side languages today. 
 
@@ -19,7 +17,7 @@ Here are two reason why:
 
 2. NodeJS has a single-threaded event loop and uses asynchronous processing. That means only one thread handles all the requests and responses while the other threads take care of the CPU heavy work [as shown here](http://i.stack.imgur.com/BTm1H.png). Since all the events are handled by a single loop, we do not have to worry about multi-threaded synchronizing and locking.
 
-## Installation
+# Installation
 
 If you haven't already, go ahead and [install NodeJS](https://nodejs.org/) to your computer. After installing NodeJS you should have node and npm command line tools installed as well.
 
@@ -41,7 +39,7 @@ So if your entry file is app.js:
 node app.js
 ```
 
-## Node Package Manager
+# Node Package Manager
 
 NPM is the [Node Package Manager](https://www.npmjs.com/). It contains a large amount of community written packages or modules that you can use for your code. An example of a package is [passport](https://www.npmjs.com/package/passport) which helps you define strategies for logging in and signing up for your site. Another example is [bcrypt](https://www.npmjs.com/package/bcrypt) which encrypts a password for you before you save it in a database.
 
@@ -107,7 +105,7 @@ If you use nodemon to run your code, every time you make a change in your code, 
 
 For more about the Package.json file [click here](http://browsenpm.org/package.json#devDependency.vows).
 
-## Callbacks
+# Callbacks
 
 It is important to know what a [callback](https://en.wikipedia.org/wiki/Callback_(computer_programming)) is to work with NodeJS. It is basically passing a function to a function. 
 
@@ -124,7 +122,7 @@ app.get('/', function(req, res, next) {
 
 How this works is that the event loop listens for events that happen at '/'. If a request is made, it then passes the function for it to be executed. In NodeJS the callbacks are asynchronous and non-blocking. That means while the function is being executed, the event loop will continue looping and listening for other requests. In the above code, the parameters are req (request), res (response), next. Typically, req contains all the information in the request. The code executes and adds a response to res. When it is done it will return next().
 
-## Frameworks
+# Frameworks
 
 To work efficiently with NodeJS, we require a framework. 
 
@@ -174,7 +172,7 @@ app.get('/events', function(req, res, next) {
 });
 ```
 
-## From-File-to-File
+# From-File-to-File
 
 To use a downloaded package in your code:
 
@@ -250,7 +248,7 @@ module.exports = function(app){
 ```
 You can use the object passed as a parameter.
 
-### Practice
+# Practice
 
 Usually the official sites offer the best documentation and tutorials on how to use their tools, however google and youtube are always your best friends.
 
@@ -270,7 +268,7 @@ _This is a tutorial on Authentication using Passport:_
 
 https://scotch.io/tutorials/easy-node-authentication-setup-and-local
 
-### Credits
+# Credits
 
 Written by [Andy Tung](https://github.com/andyytung).
 
