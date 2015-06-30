@@ -1,14 +1,14 @@
 # Getting started with NodeJS
 
-1. [Introduction](#Introduction)
-2. [The Basics](#The Basics)
-3. [Callbacks](#Callbacks)
-4. [Frameworks](#Frameworks)
-5. [Require](#Require)
-6. [Practice](#Practice)
-7. [Credits](#Credits)
+1. [Introduction](#introduction)
+2. [The Basics](#the-basics)
+3. [Callbacks](#callbacks)
+4. [Frameworks](#frameworks)
+5. [From-File-to-File](#from-file-to-file)
+6. [Practice](#practice)
+7. [Credits](#credits)
 
-### Introduction
+## Introduction
 
 NodeJS is a fairly new language with its initial release in 2009. Despite being recent, the community blew up as it is one of the most popular server side languages today. 
 
@@ -18,7 +18,7 @@ Here are two reason why:
 
 2. NodeJS has a single-threaded event loop and uses asynchronous processing. That means only one thread handles all the requests and responses while the other threads take care of the CPU heavy work [as shown here](http://i.stack.imgur.com/BTm1H.png). Since all the events are handled by a single loop, we do not have to worry about multi-threaded synchronizing and locking.
 
-### The Basics
+## The Basics
 
 If you haven't already, go ahead and [install NodeJS](https://nodejs.org/) to your computer. After installing NodeJS you should have the node and npm command line tools installed as well.
 
@@ -58,7 +58,7 @@ npm install
 ```
 After installation, the modules should be saved in a folder called node_modules.
 
-### Callbacks
+## Callbacks
 
 It is important to know what a [callback](https://en.wikipedia.org/wiki/Callback_(computer_programming)) is to work with NodeJS. It is basically passing a function to a function. 
 
@@ -75,7 +75,7 @@ app.get('/', function(req, res, next) {
 
 How this works is that the event loop listens for events that happen at '/'. If a request is made, it then passes the function for it to be executed. In NodeJS the callbacks are asynchronous and non-blocking. That means while the function is being executed, the event loop will continue looping and listening for other requests. In the above code, the parameters are req (request), res (response), next. Typically, req contains all the information in the request. The code executes and adds a response to res. When it is done it will return next().
 
-### Frameworks
+## Frameworks
 
 To work efficiently with NodeJS, we require a framework. 
 
@@ -86,14 +86,14 @@ These are probably the three most popular frameworks:
 - [Sails.js](https://www.npmjs.com/package/sails)
 
 The framework handles three major tasks:
-##### 1. [Model, View, Controller (MVC)](https://en.wikipedia.org/wiki/Model%E2%80%93view%E2%80%93controller) 
+#### 1. [Model, View, Controller (MVC)](https://en.wikipedia.org/wiki/Model%E2%80%93view%E2%80%93controller) 
 This image should help describe MVC. The framework helps you separate your files into folders with meaning. 
 
 ![MVC wikipedia](https://upload.wikimedia.org/wikipedia/commons/a/a0/MVC-Process.svg)
 
 _This image was copied from wikipedia.org_
 
-##### 2. [Representational State Transfer (REST)](https://en.wikipedia.org/wiki/Representational_state_transfer) 
+#### 2. [Representational State Transfer (REST)](https://en.wikipedia.org/wiki/Representational_state_transfer) 
 A rest [API](https://en.wikipedia.org/wiki/Application_programming_interface) does the following: Create, Receive, Update, and Delete (CRUD). In HTTP requests, it is GET, POST, PUT, DELETE. Examples of HTTP requests: When you load a website you send a GET request to the server, and the server returns you the website. When you click sign up on a website you send a POST request to the server, and the server saves your information to their database.
 
 ```NodeJS
@@ -110,7 +110,7 @@ app.post('/signup', function(req, res) {
 });	
 ```
 
-##### 3. [Routes](https://en.wikipedia.org/wiki/Semantic_URL)
+#### 3. [Routes](https://en.wikipedia.org/wiki/Semantic_URL)
 An example of routes: Facebook has /messages as a route for message i.e. https://www.facebook.com/messages/ and /events as a route for events i.e. https://www.facebook.com/events/. For Express.js' documentation on routes [click here](http://expressjs.com/starter/basic-routing.html) and for Hapi.js' documentation on routes [click here](http://hapijs.com/tutorials/routing).
 
 ```NodeJS
@@ -125,7 +125,7 @@ app.get('/events', function(req, res, next) {
 });
 ```
 
-### Require
+## From-File-to-File
 
 To use a downloaded package in your code:
 
@@ -205,19 +205,19 @@ You can use the object passed as a parameter.
 
 Usually the official sites offer the best documentation and tutorials on how to use their tools, however google and youtube are always your best friends.
 
-Express official site:
+_Express official site:_
 
 http://expressjs.com/
 
-Hapi official site:
+_Hapi official site:_
 
 http://hapijs.com/
 
-This is a tutorial on using Express and MongoDB:
+_This is a tutorial on using Express and MongoDB:_
 
 http://cwbuecheler.com/web/tutorials/2013/node-express-mongo/
 
-This is a tutorial on Authentication using Passport:
+_This is a tutorial on Authentication using Passport:_
 
 https://scotch.io/tutorials/easy-node-authentication-setup-and-local
 
