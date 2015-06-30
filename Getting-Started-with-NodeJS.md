@@ -160,7 +160,7 @@ app.post('/signup', function(req, res) {
 ```
 
 #### 3. [Routes](https://en.wikipedia.org/wiki/Semantic_URL)
-An example of routes: Facebook has /messages as a route for message i.e. https://www.facebook.com/messages/ and /events as a route for events i.e. https://www.facebook.com/events/. For Express.js' documentation on routes [click here](http://expressjs.com/starter/basic-routing.html) and for Hapi.js' documentation on routes [click here](http://hapijs.com/tutorials/routing).
+An example of routes: Facebook has /messages as a route for message i.e. https://www.facebook.com/messages/ and /events as a route for events i.e. https://www.facebook.com/events/. For Express.js' tutorial on routes [click here](http://expressjs.com/starter/basic-routing.html) and for Hapi.js' tutorial on routes [click here](http://hapijs.com/tutorials/routing).
 
 ```NodeJS
 // GET messages page
