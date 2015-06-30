@@ -1,12 +1,13 @@
 # Getting started with NodeJS
 
 1. [Introduction](#introduction)
-2. [The Basics](#the-basics)
-3. [Callbacks](#callbacks)
-4. [Frameworks](#frameworks)
-5. [From-File-to-File](#from-file-to-file)
-6. [Practice](#practice)
-7. [Credits](#credits)
+2. [Installation](#installation)
+3. [Node Package Manager]($node-package-manager)
+4. [Callbacks](#callbacks)
+5. [Frameworks](#frameworks)
+6. [From-File-to-File](#from-file-to-file)
+7. [Practice](#practice)
+8. [Credits](#credits)
 
 ## Introduction
 
@@ -18,7 +19,7 @@ Here are two reason why:
 
 2. NodeJS has a single-threaded event loop and uses asynchronous processing. That means only one thread handles all the requests and responses while the other threads take care of the CPU heavy work [as shown here](http://i.stack.imgur.com/BTm1H.png). Since all the events are handled by a single loop, we do not have to worry about multi-threaded synchronizing and locking.
 
-## The Basics
+## Installation
 
 If you haven't already, go ahead and [install NodeJS](https://nodejs.org/) to your computer. After installing NodeJS you should have node and npm command line tools installed as well.
 
@@ -39,6 +40,8 @@ So if your entry file is app.js:
 ```bash
 node app.js
 ```
+
+## Node Package Manager
 
 NPM is the [Node Package Manager](https://www.npmjs.com/). It contains a large amount of community written packages or modules that you can use for your code. An example of a package is [passport](https://www.npmjs.com/package/passport) which helps you define strategies for logging in and signing up for your site. Another example is [bcrypt](https://www.npmjs.com/package/bcrypt) which encrypts a password for you before you save it in a database.
 
@@ -94,13 +97,15 @@ For example:
 npm install nodemon -g
 ```
 
-The package nodemon stands for node monitor.
+The package [nodemon](https://www.npmjs.com/package/nodemon) stands for node monitor.
 
 ```bash
 nodemon app.js
 ```
 
-If you use nodemon to run your code, every time you make a change in your code, it will automatically restart so you don't have to constantly reboot your application. Alternatives to nodemon are supervisor and pm2.
+If you use nodemon to run your code, every time you make a change in your code, it will automatically restart so you don't have to constantly reboot your application. Alternatives to nodemon are [supervisor](https://www.npmjs.com/package/supervisor) and [pm2](https://www.npmjs.com/package/pm2).
+
+For more about the Package.json file [click here](http://browsenpm.org/package.json#devDependency.vows).
 
 ## Callbacks
 
