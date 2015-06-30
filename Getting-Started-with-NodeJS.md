@@ -20,13 +20,24 @@ Here are two reason why:
 
 ## The Basics
 
-If you haven't already, go ahead and [install NodeJS](https://nodejs.org/) to your computer. After installing NodeJS you should have the node and npm command line tools installed as well.
+If you haven't already, go ahead and [install NodeJS](https://nodejs.org/) to your computer. After installing NodeJS you should have node and npm command line tools installed as well.
 
 ```bash
 which node
 /usr/local/bin/node
 which npm
 /usr/local/bin/npm
+```
+
+To run your code:
+
+```bash
+node <entry file>
+```
+So if your entry file is app.js:
+
+```bash
+node app.js
 ```
 
 NPM is the [Node Package Manager](https://www.npmjs.com/). It contains a large amount of community written packages or modules that you can use for your code. An example of a package is [passport](https://www.npmjs.com/package/passport) which helps you define strategies for logging in and signing up for your site. Another example is [bcrypt](https://www.npmjs.com/package/bcrypt) which encrypts a password for you before you save it in a database.
@@ -37,7 +48,7 @@ Package.json is a file that contains metadata about your application or code. An
   "name": "basic-express-app",
   "version": "1.0.0",
   "scripts": {
-    "start": "node ./bin/www"
+    "start": "node app.js"
   },
   "dependencies": {
     "body-parser": "~1.12.4",
@@ -52,11 +63,44 @@ Package.json is a file that contains metadata about your application or code. An
 ```
 This file contains the name of the application, the version, a script, and the dependencies.
 
+The script says:
+
+```bash
+npm start
+```
+will execute
+
+```bash
+node app.js
+```
+
 The dependencies are packages from the [Node Package Manager](https://www.npmjs.com/). To install the dependencies for the application if they are not already installed in the current directory:
 ```bash
 npm install
 ```
 After installation, the modules should be saved in a folder called node_modules.
+
+To install a package globally add the option -g:
+
+```bash
+npm install <package name> -g
+```
+
+A reason to install a package globally is to use the command line tools for that package.
+
+For example:
+
+```bash
+npm install nodemon -g
+```
+
+The package nodemon stands for node monitor.
+
+```bash
+nodemon app.js
+```
+
+If you use nodemon to run your code, every time you make a change in your code, it will automatically restart so you don't have to constantly reboot your application. Alternatives to nodemon are supervisor and pm2.
 
 ## Callbacks
 
