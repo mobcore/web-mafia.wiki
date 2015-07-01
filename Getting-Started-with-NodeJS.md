@@ -117,10 +117,11 @@ app.get('/', function(req, res, next) {
     //This is inside the callback
 
     res.render('index');
+    return next();
 });
 ```
 
-How this works is that the event loop listens for events that happen at '/'. If a request is made, it then passes the function for it to be executed. In NodeJS the callbacks are asynchronous and non-blocking. That means while the function is being executed, the event loop will continue looping and listening for other requests. In the above code, the parameters are req (request), res (response), next. Typically, req contains all the information in the request. The code executes and adds a response to res. When it is done it will return next().
+How this works is that the event loop listens for events that happen at '/'. If a request is made, it then passes the function for it to be executed. In NodeJS the callbacks are asynchronous and non-blocking. That means while the function is being executed, the event loop will continue looping and listening for other requests. In the above code, the parameters are req (request), res (response), next. Typically, req contains all the information in the request. The code executes and adds a response to res. When it is done it will return next(). When not specified, the code will return next() once it finishes executing the code.
 
 # Frameworks
 
@@ -132,8 +133,9 @@ These are probably the three most popular frameworks:
 - [Hapi.js](https://www.npmjs.com/package/hapi)
 - [Sails.js](https://www.npmjs.com/package/sails)
 
-The framework handles three major tasks:
+The framework handles four major tasks:
 #### 1. [Model, View, Controller (MVC)](https://en.wikipedia.org/wiki/Model%E2%80%93view%E2%80%93controller) 
+
 This image should help describe MVC. The framework helps you separate your files into folders with meaning. 
 
 ![MVC wikipedia](https://upload.wikimedia.org/wikipedia/commons/a/a0/MVC-Process.svg)
@@ -141,6 +143,7 @@ This image should help describe MVC. The framework helps you separate your files
 _This image was copied from wikipedia.org_
 
 #### 2. [Representational State Transfer (REST)](https://en.wikipedia.org/wiki/Representational_state_transfer) 
+
 A rest [API](https://en.wikipedia.org/wiki/Application_programming_interface) does the following: Create, Receive, Update, and Delete (CRUD). In HTTP requests, it is GET, POST, PUT, DELETE. Examples of HTTP requests: When you load a website you send a GET request to the server, and the server returns you the website. When you click sign up on a website you send a POST request to the server, and the server saves your information to their database.
 
 ```NodeJS
@@ -158,19 +161,66 @@ app.post('/signup', function(req, res) {
 ```
 
 #### 3. [Routes](https://en.wikipedia.org/wiki/Semantic_URL)
+
 An example of routes: Facebook has /messages as a route for message i.e. https://www.facebook.com/messages/ and /events as a route for events i.e. https://www.facebook.com/events/. For Express.js' tutorial on routes [click here](http://expressjs.com/starter/basic-routing.html) and for Hapi.js' tutorial on routes [click here](http://hapijs.com/tutorials/routing).
 
 ```NodeJS
 // GET messages page
-app.get('/messages', function(req, res, next) {
+app.get('/messages', function(req, res) {
     res.render('messages');
 });
 
 // GET events page
-app.get('/events', function(req, res, next) {
+app.get('/events', function(req, res) {
     res.render('events');
 });
 ```
+
+#### 4. [Middleware](https://en.wikipedia.org/wiki/Middleware)
+
+A framework is a series of middleware call. You can think of middleware as a pipeline for your HTTP request. Once you receive an HTTP request, the framework takes that HTTP request and sends it down the pipeline to process it. Each middleware is a piece of code that can read or write to the HTTP request and HTTP response. Once it is done with its purpose, it will return next() so the next middleware can process it.
+
+![middleware](http://www.programering.com/images/remote/ZnJvbT1jbmJsb2dzJnVybD1jbWJ3NVNOeFVET3hZek56TURPMVFUTXpFekx4QVROeEFqTXZJek00TURNMzh5WnZ4bVl2MDJiajV5WnZ4bVkwbG1iajV5Y2xkV1l0bDJMdm9EYzBSSGE.jpg)
+
+_This image was found on google.com image search_
+
+Middleware can happen before your code and after your code.
+
+When you write the code:
+
+```NodeJS
+//GET homepage
+app.get('/', function(req, res) {
+    res.render('index');
+});
+```
+
+Before your code is reached the request and response could already be modified by previous middleware. After your code is finished, it could also be piped to other middleware that will modify the request and response some more.
+
+This is an example of initializing Express with middleware:
+
+```NodeJS
+//Requiring node modules
+var express = require('express');
+var morgan = require('morgan');
+var bodyParser = require('body-parser');
+var cookieParser = require('cookie-parser');
+var app = express();
+
+//Setting up express
+app.use(morgan('dev'));
+app.use(bodyParser.json());
+app.use(bodyParser.urlencoded({ extended: false }));
+app.use(cookieParser());
+```
+
+[morgan](https://www.npmjs.com/package/morgan) is a middleware that logs all HTTP requests to the console.
+
+[bodyParser](https://www.npmjs.com/package/body-parser) is a middleware that get information from HTML forms.
+
+[cookieParser](https://www.npmjs.com/package/cookie-parser) is a middleware that reads cookies.
+
+There are a lot of other middleware you can add to your framework. Find the ones that are suitable for your application!
 
 # From-File-to-File
 
@@ -187,15 +237,12 @@ For example if you initialize the express app in one file:
 ```NodeJS
 //Requiring node modules
 var express = require('express');
-var path = require('path');
-var favicon = require('serve-favicon');
 var logger = require('morgan');
-var cookieParser = require('cookie-parser');
 var bodyParser = require('body-parser');
+var cookieParser = require('cookie-parser');
 var app = express();
 
 //Setting up express
-app.use(favicon(__dirname + '/public/favicon.ico'));
 app.use(logger('dev'));
 app.use(bodyParser.json());
 app.use(bodyParser.urlencoded({ extended: false }));
@@ -273,3 +320,5 @@ https://scotch.io/tutorials/easy-node-authentication-setup-and-local
 Written by [Andy Tung](https://github.com/andyytung).
 
 Special thanks to [Mike Linde](https://www.npmjs.com/~jawjlindo) and [Ryan Wilson](https://www.npmjs.com/~icehunter) at Move Inc. for a presentation on NodeJS.
+
+Also LearnCode.academy for great youtube videos. https://www.youtube.com/user/learncodeacademy/
