@@ -70,6 +70,8 @@ The MEAN stack (mongodb, express, angular, nodejs). The lobby and game room shou
 
 [travis-ci](https://travis-ci.org/) for continuous integration.
 
+[Mocha](http://mochajs.org/) for testing.
+
 [Stylus](https://learnboost.github.io/stylus/) or [Less](http://lesscss.org/) for CSS. To be determined.
 
 [Handlebars](http://handlebarsjs.com/) for semantic templates.
