@@ -86,7 +86,7 @@ For the full list of npm and bower packages used for this web application visit 
 
 # User Experience
 
-This section should describe the web page design. There should be another wiki page about this. Not yet made.
+We have nothing at the moment for user interface and user experience even if you checkout our [user experience](https://github.com/mobcore/web-mafia/wiki/User-Experience) page.
 
 # Functionality
 
