@@ -1,4 +1,4 @@
-This page will describe all you need to know about the project.
+This page will describe all you need to know about the project. Note that everything in this page is subject to change and upgrade.
 
 1. [Overview of the Game](#overview-of-the-game)
 1. [Website Layout](#website-layout)
@@ -77,6 +77,8 @@ The MEAN stack (mongodb, express, angular, nodejs). The lobby and game room shou
 [Gitter](https://gitter.im/) Gitter for our chatroom.
 
 [Docker](https://www.docker.com/) and [Gulp](http://gulpjs.com/). Unfortunately I don't know much about these two yet.
+
+[Jshint](http://jshint.com/). I don't know much about this either.
 
 For the full list of npm and bower packages used for this web application visit [NPM and Bower Packages Used](https://github.com/mobcore/web-mafia/wiki/NPM-Packages-Used).
 
