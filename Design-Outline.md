@@ -78,7 +78,9 @@ The MEAN stack (mongodb, express, angular, nodejs). The lobby and game room shou
 
 [Gitter](https://gitter.im/) for our chatroom.
 
-[Docker](https://www.docker.com/) and [Gulp](http://gulpjs.com/). Unfortunately I don't know much about these two yet.
+[Gulp](http://gulpjs.com/) for our build system.
+
+[Docker](https://www.docker.com/). I don't know much about.
 
 [Jshint](http://jshint.com/). I don't know much about this either.
 
