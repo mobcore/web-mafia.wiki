@@ -1,1 +1,0 @@
-This page will be how to get started from nothing to hero.
