@@ -1,4 +1,26 @@
-This is a file of all the npm packages used in the mafia code as well as a description of what each of them do. You can find the full documentation on each of these packages on https://www.npmjs.com/.
+This is a file of will contain all the tools we are using for this project.
+
+The MEAN stack (mongodb, express, angular, nodejs). The lobby and game room should use angular to make single page applications.
+
+[travis-ci](https://travis-ci.org/) for continuous integration.
+
+[Mocha](http://mochajs.org/) for testing.
+
+[Stylus](https://learnboost.github.io/stylus/) or [Less](http://lesscss.org/) for CSS. To be determined.
+
+[Handlebars](http://handlebarsjs.com/) for semantic templates.
+
+[Gitter](https://gitter.im/) for our chatroom.
+
+[Gulp](http://gulpjs.com/) for our build system.
+
+[Docker](https://www.docker.com/). I don't know much about.
+
+[Jshint](http://jshint.com/). I don't know much about this either.
+
+For the full list of npm and bower packages used for this web application visit [NPM and Bower Packages Used](https://github.com/mobcore/web-mafia/wiki/NPM-Packages-Used).
+
+Below are all the npm packages used in the mafia code as well as a description of what each of them do. You can find the full documentation on each of these packages on https://www.npmjs.com/.
 
 1. [express](#express)
 1. [morgan](#morgan)
