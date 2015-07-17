@@ -1,22 +1,22 @@
 This is a file of will contain all the tools we are using for this project.
 
-The MEAN stack (mongodb, express, angular, nodejs). The lobby and game room should use angular to make single page applications.
+1. The MEAN stack (mongodb, express, angular, nodejs). The lobby and game room should use angular to make single page applications.
 
-[travis-ci](https://travis-ci.org/) for continuous integration.
+1. [travis-ci](https://travis-ci.org/) for continuous integration.
 
-[Mocha](http://mochajs.org/) for testing.
+1. [Mocha](http://mochajs.org/) for testing.
 
-[Stylus](https://learnboost.github.io/stylus/) or [Less](http://lesscss.org/) for CSS. To be determined.
+1. [Stylus](https://learnboost.github.io/stylus/) or [Less](http://lesscss.org/) for CSS. To be determined.
 
-[Handlebars](http://handlebarsjs.com/) for semantic templates.
+1. [Handlebars](http://handlebarsjs.com/) for semantic templates.
 
-[Gitter](https://gitter.im/) for our chatroom.
+1. [Gitter](https://gitter.im/) for our chatroom.
 
-[Gulp](http://gulpjs.com/) for our build system.
+1. [Gulp](http://gulpjs.com/) for our build system.
 
-[Docker](https://www.docker.com/). I don't know much about.
+1. [Docker](https://www.docker.com/). I don't know much about.
 
-[Jshint](http://jshint.com/). I don't know much about this either.
+1. [Jshint](http://jshint.com/). I don't know much about this either.
 
 For the full list of npm and bower packages used for this web application visit [NPM and Bower Packages Used](https://github.com/mobcore/web-mafia/wiki/NPM-Packages-Used).
 
