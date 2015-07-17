@@ -66,25 +66,7 @@ Game room is where the game happens. The game room moderator can start the game 
 
 # Tools and Framework
 
-The MEAN stack (mongodb, express, angular, nodejs). The lobby and game room should use angular to make single page applications.
-
-[travis-ci](https://travis-ci.org/) for continuous integration.
-
-[Mocha](http://mochajs.org/) for testing.
-
-[Stylus](https://learnboost.github.io/stylus/) or [Less](http://lesscss.org/) for CSS. To be determined.
-
-[Handlebars](http://handlebarsjs.com/) for semantic templates.
-
-[Gitter](https://gitter.im/) for our chatroom.
-
-[Gulp](http://gulpjs.com/) for our build system.
-
-[Docker](https://www.docker.com/). I don't know much about.
-
-[Jshint](http://jshint.com/). I don't know much about this either.
-
-For the full list of npm and bower packages used for this web application visit [NPM and Bower Packages Used](https://github.com/mobcore/web-mafia/wiki/NPM-Packages-Used).
+To know more about the tools and frameworks for this project visit our [tools and framework](https://github.com/mobcore/web-mafia/wiki/Tools-and-Framework) page.
 
 # User Experience
 
