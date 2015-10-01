@@ -64,14 +64,6 @@ Lobby will be where all the game rooms and active game rooms will be displayed. 
 
 Game room is where the game happens. The game room moderator can start the game with all the players that joined the game room. 
 
-# Tools and Framework
-
-To know more about the tools and frameworks for this project visit our [tools and framework](https://github.com/mobcore/web-mafia/wiki/Tools-and-Framework) page.
-
-# User Experience
-
-We have nothing at the moment for user interface and user experience even if you checkout our [user experience](https://github.com/mobcore/web-mafia/wiki/User-Experience) page.
-
 # Functionality
 
 This is a list of some of the functionalities that the web application should have.
